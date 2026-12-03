@@ -21,7 +21,11 @@ L’ingénierie Nexus se prolonge dans des projets professionnels : découverte 
 - **3A Assurances / VIAgence :** parcours Copilot, exercices et corrigés, démonstration agentique sur corpus fictif (270 mails, 55 PDF distincts), recette de suivi de dossier avec Codex CLI et contrôle humain. [Plateforme publique](https://atelier-copilot-3a.vercel.app/). Les effets sur les apprentissages et la productivité restent à évaluer.
 - **Autres cadrages professionnels :** conception de workflows de contrôle documentaire avec règles déterministes et validation humaine ; conception de plateformes de pratique après la formation, avec réemploi des parcours. Ces travaux sont des cadrages et expérimentations, non des déploiements certifiés. Les noms, documents et conditions commerciales des projets non publics restent confidentiels.
 
-Quatre profils publics actualisés le 3 décembre complètent les quatre profils sectoriels conservés du 27 novembre. Les nouvelles références confidentielles sont présentées par le type de mission.
+**Contrôle documentaire de paie — matinée du 3 décembre.** Diagnostic anonymisé de deux classeurs (198 lignes, 119 clés, 25 sections), référentiel de 29 à 37 règles candidates, 21/21 tests synthétiques du harnais V0.2. Après refus du fournisseur IA hébergé, trois scénarios fictifs sont exécutés depuis une préversion web via Codex CLI et MCP (24,7–29,2 s) : écart à examiner, justificatif conditionnel, arrêt pour donnée manquante. Contrôles de refus et reprise du relais documentés. Le contrat métier V0.3 précise la chaîne cible, du contrôle des deux exports au classeur et au compte rendu ; il reste à valider. Le travail de la matinée réemploie des briques de 3A. [Cadrage public PDF](assets/Cadrage_public_agent_controle_paie_2026-12-03.pdf) · [Cas détaillé](CASE_AGENT_CONTROLE_PAIE_20261203.md) · [Interface pédagogique](https://atelier-ia-paie.vercel.app/). L’inférence était limitée à la séance ; cette recette n’est pas une preuve de disponibilité permanente ou d’exécution du moteur Nexus.
+
+**Plateformes pédagogiques livrées.** [MBway M1](https://mbway-veille.vercel.app/) : veille stratégique, 21 h en six séances, cours, cas, exercices corrigés et dossier de veille en sept parties. [IPAC B3](https://ipac-b3-flux-etudiants.vercel.app/) : gestion des flux en six séances, diagnostic, exercices, corrigés, critères et deux remises documentées. [EFS / Bahy](https://efs-rpms-management.kallosallr.chatgpt.site/) : management et animation, carnet, remises, corrections et trois langues ; recette sur remises fictives avec reçu et écriture vérifiés. Les effets d’apprentissage restent à évaluer.
+
+Les huit profils publics sont actualisés le 3 décembre (révision 2). Les références confidentielles sont présentées par le type de mission.
 
 ## Comprendre le fonctionnement
 
@@ -54,10 +58,12 @@ Le règlement et le Contrat blanc pédagogique constituent le cadre de SA. [La K
 
 Intervenant en enseignement supérieur (MBway, IPAC), formation professionnelle en assurance (VIAgence / 3A Assurances) et management en CFA (École Française Supérieure via Bahy). Le portefeuille propose huit profils complémentaires, dont le développement stratégique et les partenariats.
 
-→ [CV et entrées de parcours](CV_PORTFOLIO.md) · [CV général PDF](assets/Lucas_Benavenuto_CV_General_2026-12-03.pdf)
+→ [CV et entrées de parcours](CV_PORTFOLIO.md) · [CV général PDF](assets/Lucas_Benavenuto_CV_General_2026-12-03_V2.pdf)
+
+[LinkedIn](https://www.linkedin.com/in/lucas-benavenuto-ba6775135/) · [Newsletter Résilience & Synergie](https://www.linkedin.com/newsletters/la-kle-r%C3%A9silience-synergie-7266945786234519552)
 
 ## Cette publication
 
-Le showcase public expose des usages, une architecture et des limites. Il ne distribue ni moteur privé, ni corpus, ni capture de session, ni contrats permettant de reconstruire les mécanismes d’autorité. L’actualisation du 3 décembre enrichit les cas situés et quatre profils ; les sources techniques et les états antérieurs restent conservés. [Contrôles du 3 décembre](PUBLICATION_QA_20261203.md).
+Le showcase public expose des usages, une architecture et des limites. Il ne distribue ni moteur privé, ni corpus, ni capture de session, ni contrats permettant de reconstruire les mécanismes d’autorité. L’actualisation du 3 décembre enrichit les cas situés et les huit profils ; les sources techniques et les états antérieurs restent conservés. [Contrôles de la révision 2](PUBLICATION_QA_20261203_V2.md).
 
 [Manifeste et filiation](SHOWCASE_MANIFEST.md) · [Contrôle du portefeuille du 27 novembre](PUBLICATION_QA_20261127.md) · [Contrôle historique du 5 novembre](PUBLICATION_QA_20261105.md) · [Notice](NOTICE.md) · [Copyright](COPYRIGHT.md)

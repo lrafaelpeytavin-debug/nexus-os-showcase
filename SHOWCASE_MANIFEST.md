@@ -1,5 +1,9 @@
 # Manifeste de publication
 
+## Révision 2 — 3 décembre 2026
+
+Les huit CV publics sont actualisés et reliés aux cinq plateformes pédagogiques, au cadrage public anonymisé de l’agent paie, à LinkedIn et à la newsletter. Le cas détaillé distingue diagnostic agrégé, harnais V0.2, trois exécutions web via relais Codex CLI et contrat métier V0.3 proposé. Les expériences MBway, IPAC et EFS sont explicitées. Les sources de travail, CV nominatifs de candidature, pièces réelles, code d’exécution et configurations restent privés. Les PDF antérieurs demeurent accessibles ; l’alias stable du CV général sert la révision 2. Aucune nouvelle version du runtime n’est revendiquée. [QA révision 2](PUBLICATION_QA_20261203_V2.md) · [Cas public](CASE_AGENT_CONTROLE_PAIE_20261203.md) · [Portefeuille](CV_PORTFOLIO.md).
+
 ## Actualisation du 3 décembre 2026
 
 Quatre profils (général, IA, formation et développement stratégique) actualisés ; quatre profils sectoriels du 27 novembre conservés. Les PDF publics distincts des versions de candidature exposent les réalisations situées avec anonymisation des nouvelles références. README, page web, registre de preuves et portefeuille sont raccordés. Le lien stable du CV général sert la nouvelle édition ; les fichiers datés antérieurs restent accessibles. Aucune modification du moteur ou des sources privées. [Contrôles](PUBLICATION_QA_20261203.md) · [Portefeuille](CV_PORTFOLIO.md).

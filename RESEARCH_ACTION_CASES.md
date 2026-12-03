@@ -77,9 +77,19 @@ Une séance des Enquêtes du Vivant a mis en discussion les conditions de la par
 
 Le [parcours Copilot 3A](https://atelier-copilot-3a.vercel.app/) permet de travailler sur le suivi de dossiers, la vérification de pièces et la préparation de réponses. La spécialisation associe une démonstration agentique avec Codex CLI à un exercice de construction de méthode et de contrôle humain. Le travail de conception s’appuie sur les outils réellement accessibles aux participants. Le corpus est fictif. La prochaine évaluation distingue la recette technique, la capacité du formateur à conduire la tâche et la reprise par les participants.
 
-## Cas G — Transposer les méthodes à des besoins métiers (3 décembre 2026)
+## Cas G — Du diagnostic au prototype de contrôle de paie (3 décembre 2026)
 
-Le travail de diagnostic et de conception relie des besoins professionnels à des sorties attendues, des règles vérifiables, des essais et des conditions de reprise. Deux cadrages complémentaires portent sur le contrôle documentaire assisté par IA et la pratique après une formation. Les prototypes et propositions conservent leur statut : leur déploiement et leur effet en situation réelle doivent encore être évalués. La contribution de Nexus porte sur les méthodes de travail et la continuité documentaire ; l'exécution des outils se qualifie dans chaque environnement. Les références confidentielles sont anonymisées.
+La matinée a permis de passer de l’examen anonymisé de deux classeurs (198 lignes, 119 clés, 25 sections) au référentiel versionné (29 puis 37 règles candidates), au harnais V0.2 (21 tests synthétiques réussis), au contrat V0.3 et à la plateforme pédagogique. Après refus du fournisseur IA hébergé, le relais Codex CLI et MCP a exécuté trois scénarios fictifs en préversion web : écart à examiner, justificatif conditionnel, arrêt pour donnée manquante. Les appels observés ont duré de 24,7 à 29,2 secondes ; les refus et la reprise du relais ont été documentés.
+
+Les briques de 3A ont été réemployées ; le temps de conception complet n'a pas été mesuré. Les résultats qualifient le démonstrateur et le harnais V0.2. La génération complète du classeur, les intégrations métier et la validation de V0.3 restent à éprouver, tout comme les gains métiers. L'inférence était limitée à la séance ; l'exécution est distincte du runtime Nexus.
+
+[Cadrage public PDF](assets/Cadrage_public_agent_controle_paie_2026-12-03.pdf) · [Cas détaillé](CASE_AGENT_CONTROLE_PAIE_20261203.md) · [Atelier pédagogique](https://atelier-ia-paie.vercel.app/).
+
+## Cas H — Plateformes d’enseignement et continuité pédagogique
+
+[MBway M1](https://mbway-veille.vercel.app/) : veille stratégique, 21 h en six séances, cours, cas, exercices corrigés et dossier de veille en sept parties. [IPAC B3](https://ipac-b3-flux-etudiants.vercel.app/) : gestion des flux en six séances, diagnostic, exercices, corrigés et deux remises documentées. [EFS / Bahy](https://efs-rpms-management.kallosallr.chatgpt.site/) : management et animation, carnet, remises, corrections et trois langues ; recette sur remises fictives avec reçu et écriture vérifiés. Ces livrables rendent la démarche pédagogique reprenable ; les acquis et l'effet du dispositif restent à évaluer.
+
+D’autres cadrages professionnels explorent le réemploi des parcours après formation. Ils restent des propositions. Les sources et références confidentielles sont conservées dans leurs espaces autorisés.
 
 ## Comment lire les preuves
 

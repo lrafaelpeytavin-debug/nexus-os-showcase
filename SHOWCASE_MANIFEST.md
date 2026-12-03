@@ -1,5 +1,9 @@
 # Manifeste de publication
 
+## Révision 3 — 3 décembre 2026
+
+Révision éditoriale des huit CV publics : apport au destinataire, hiérarchie des missions et preuves, lisibilité, maintien des liens. Nexus OS est présenté comme R&D et méthode, avec les preuves déjà qualifiées. Aucune nouvelle recette métier, aucun impact mesuré ni nouvelle version du moteur. Éditions antérieures conservées ; alias général et cartes du portfolio raccordés. [Contrôles](PUBLICATION_QA_20261203_V3.md).
+
 ## Révision 2 — 3 décembre 2026
 
 Les huit CV publics sont actualisés et reliés aux cinq plateformes pédagogiques, au cadrage public anonymisé de l’agent paie, à LinkedIn et à la newsletter. Le cas détaillé distingue diagnostic agrégé, harnais V0.2, trois exécutions web via relais Codex CLI et contrat métier V0.3 proposé. Les expériences MBway, IPAC et EFS sont explicitées. Les sources de travail, CV nominatifs de candidature, pièces réelles, code d’exécution et configurations restent privés. Les PDF antérieurs demeurent accessibles ; l’alias stable du CV général sert la révision 2. Aucune nouvelle version du runtime n’est revendiquée. [QA révision 2](PUBLICATION_QA_20261203_V2.md) · [Cas public](CASE_AGENT_CONTROLE_PAIE_20261203.md) · [Portefeuille](CV_PORTFOLIO.md).

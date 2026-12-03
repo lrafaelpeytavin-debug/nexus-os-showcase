@@ -25,7 +25,7 @@ L’ingénierie Nexus se prolonge dans des projets professionnels : découverte 
 
 **Plateformes pédagogiques livrées.** [MBway M1](https://mbway-veille.vercel.app/) : veille stratégique, 21 h en six séances, cours, cas, exercices corrigés et dossier de veille en sept parties. [IPAC B3](https://ipac-b3-flux-etudiants.vercel.app/) : gestion des flux en six séances, diagnostic, exercices, corrigés, critères et deux remises documentées. [EFS / Bahy](https://efs-rpms-management.kallosallr.chatgpt.site/) : management et animation, carnet, remises, corrections et trois langues ; recette sur remises fictives avec reçu et écriture vérifiés. Les effets d’apprentissage restent à évaluer.
 
-Les huit profils publics sont actualisés le 3 décembre (révision 2). Les références confidentielles sont présentées par le type de mission.
+Les huit profils publics sont actualisés le 3 décembre (révision 3). Chaque profil présente d’abord l’apport au destinataire, les réalisations et leurs critères de recette ; la R&D Nexus reste un appui méthodologique. Les références confidentielles sont présentées par le type de mission.
 
 ## Comprendre le fonctionnement
 
@@ -58,12 +58,12 @@ Le règlement et le Contrat blanc pédagogique constituent le cadre de SA. [La K
 
 Intervenant en enseignement supérieur (MBway, IPAC), formation professionnelle en assurance (VIAgence / 3A Assurances) et management en CFA (École Française Supérieure via Bahy). Le portefeuille propose huit profils complémentaires, dont le développement stratégique et les partenariats.
 
-→ [CV et entrées de parcours](CV_PORTFOLIO.md) · [CV général PDF](assets/Lucas_Benavenuto_CV_General_2026-12-03_V2.pdf)
+→ [CV et entrées de parcours](CV_PORTFOLIO.md) · [CV général PDF](assets/Lucas_Benavenuto_CV_General_2026-12-03_V3.pdf)
 
 [LinkedIn](https://www.linkedin.com/in/lucas-benavenuto-ba6775135/) · [Newsletter Résilience & Synergie](https://www.linkedin.com/newsletters/la-kle-r%C3%A9silience-synergie-7266945786234519552)
 
 ## Cette publication
 
-Le showcase public expose des usages, une architecture et des limites. Il ne distribue ni moteur privé, ni corpus, ni capture de session, ni contrats permettant de reconstruire les mécanismes d’autorité. L’actualisation du 3 décembre enrichit les cas situés et les huit profils ; les sources techniques et les états antérieurs restent conservés. [Contrôles de la révision 2](PUBLICATION_QA_20261203_V2.md).
+Le showcase public expose des usages, une architecture et des limites. Il ne distribue ni moteur privé, ni corpus, ni capture de session, ni contrats permettant de reconstruire les mécanismes d’autorité. L’actualisation du 3 décembre enrichit les cas situés et les huit profils ; les sources techniques et les états antérieurs restent conservés. [Contrôles de la révision 3](PUBLICATION_QA_20261203_V3.md).
 
 [Manifeste et filiation](SHOWCASE_MANIFEST.md) · [Contrôle du portefeuille du 27 novembre](PUBLICATION_QA_20261127.md) · [Contrôle historique du 5 novembre](PUBLICATION_QA_20261105.md) · [Notice](NOTICE.md) · [Copyright](COPYRIGHT.md)

@@ -1,6 +1,6 @@
 # CV et parcours de Lucas Rafael Benavenuto
 
-Actualisation du **27 novembre 2026**. Sept CV présentent le même parcours selon le besoin du lecteur.
+PDF publics du **27 novembre 2026** ; note de parcours actualisée le **3 décembre 2026**. Sept CV présentent le même parcours selon le besoin du lecteur.
 
 | Entrée | Usage | Document |
 |---|---|---|
@@ -21,6 +21,15 @@ Actualisation du **27 novembre 2026**. Sept CV présentent le même parcours sel
 **Recherche-action et IA locale.** Le pilote documentaire Nexus du 5 novembre est complété par la relecture de citations du 22 novembre. Un relevé intermédiaire a été présenté dans un atelier Enquêtes du Vivant le 22 novembre ; le facilitateur rapporte l’utilisation de Qwen local. Le reçu d’exécution correspondant reste à rapprocher. [Preuves et portée](PROOF_OF_USE.md).
 
 **Parcours historique.** Les expériences d’écologie, de pédagogie, de médiation et de coordination restent documentées dans les CV et les recommandations associées au parcours.
+
+## De l’usage situé aux livrables — 3 décembre 2026
+
+L’ingénierie Nexus se prolonge dans des projets professionnels : découverte du besoin, qualification des sources et des droits, conception de workflows et de parcours pédagogiques, production de livrables, contrôle, suivi des productions et réemploi. Cette continuité de méthode n’implique pas que chaque projet utilise le moteur Nexus OS.
+
+- **3A Assurances / VIAgence :** parcours Copilot, exercices et corrigés, démonstration agentique sur corpus fictif (270 mails, 55 PDF distincts), recette de suivi de dossier avec Codex CLI et contrôle humain. [Plateforme publique](https://atelier-copilot-3a.vercel.app/). Les effets sur les apprentissages et la productivité restent à évaluer.
+- **Autres cadrages professionnels :** conception de workflows de contrôle documentaire avec règles déterministes et validation humaine ; conception de plateformes de pratique après la formation, avec réemploi des parcours. Ces travaux sont des cadrages et expérimentations, non des déploiements certifiés. Les noms, documents et conditions commerciales des projets non publics restent confidentiels.
+
+Le portefeuille public de PDF reste daté du 27 novembre 2026. La présente actualisation concerne le récit des usages, les méthodes et les limites de preuve, pas une nouvelle version du moteur ni la publication de CV nominatifs récents.
 
 ## Repères datés
 

@@ -1,11 +1,11 @@
-# Du diagnostic métier au prototype agentique : contrôle documentaire de paie
+# Concevoir un agent métier adaptable : le contrôle social comme terrain d’expérimentation
 
 **Cas situé — 3 décembre 2026 · Lucas Benavenuto / La KLE · Nexus OS**  
-Conception et recette réalisées sur la matinée, avec réemploi de briques préparées pour un précédent atelier. Données de démonstration fictives ; observations agrégées anonymisées. Le contrat métier V0.3 est une proposition à valider.
+Conception et recette réalisées sur la matinée, avec réemploi de briques préparées pour un précédent atelier. Données de démonstration fictives ; observations agrégées anonymisées. Le contrat métier V0.3.1 clarifie la cible adaptative et reste une proposition à valider.
 
 ## 1. Le besoin : produire un contrôle exploitable
 
-Un professionnel veut reprendre un contrôle récurrent de charges sociales à partir de deux exports de paie. Il s’agit de produire un classeur de contrôle vérifiable et un projet de compte rendu, puis de laisser au professionnel la décision et la transmission. Le contrôle historique sert de modèle de travail, pas d’entrée obligatoire de chaque traitement. Un second besoin de rapprochement de facturation a été identifié et reste distinct.
+Le besoin métier est de produire un contrôle récurrent de cohérence sociale à partir d’exports de paie hétérogènes, selon l’entreprise, la période et les données disponibles. Les deux classeurs reçus ont servi de corpus d’enquête et de spécification pour formaliser une architecture adaptable : ils ne fixent pas la cardinalité, les colonnes ou les populations des futures entrées. Il s’agit de produire un classeur de contrôle vérifiable et un projet de compte rendu, puis de laisser au professionnel la décision et la transmission. Le contrôle historique sert de modèle de travail, pas d’entrée obligatoire de chaque traitement. Un second besoin de rapprochement de facturation a été identifié et reste distinct.
 
 L’examen de deux classeurs a permis de relever 198 lignes de cotisations, 119 clés de rapprochement et 25 sections. Les 198 lignes satisfaisaient le rapprochement arithmétique cotisations salariales + patronales = total à un centime près ; 24 sous-totaux détaillés ont été rapprochés, un détail manquait. Des périmètres d’effectifs demandaient confirmation. Ces constats ont orienté le contrat : expliciter unité, période, population et preuve, éviter une conclusion quand les données sont insuffisantes.
 
@@ -13,9 +13,9 @@ L’examen de deux classeurs a permis de relever 198 lignes de cotisations, 119 
 
 **Atelier pédagogique.** Une interface web permet de configurer les compétences et de travailler sur trois dossiers fictifs. L’agent choisit les outils autorisés ; les fonctions déterministes effectuent les calculs, contrôlent les entrées et produisent le verdict. La personne examine les résultats et les traces. Le relais Codex CLI et les appels d’outils MCP reprennent une logique expérimentée dans le parcours assurance 3A. Le fournisseur IA hébergé initialement retenu a refusé les appels ; une reprise via le poste formateur a permis d’exécuter les essais réels depuis une préversion web. L’accès à l’inférence était limité à la séance ; l’interface peut rester consultable après sa fermeture.
 
-**Agent métier cible.** Le contrat V0.3 prévoit une chaîne de cinq fonctions :
+**Agent métier cible.** Le contrat candidat V0.3.1 prévoit une chaîne de cinq fonctions :
 
-1. Qualifier les deux exports XLS/XLSX et leur périmètre, en préservant les références aux sources.
+1. Qualifier les exports reçus, détecter formats et schémas inconnus, identifier les unités et périmètres, proposer et faire valider les mappings sémantiques ; préserver les références aux sources.
 2. Détecter les populations et catégories qui changent le contrôle, plutôt que présumer un découpage fixe.
 3. Sélectionner des règles datées et contextualisées (réglementation, convention applicable, règles approuvées de l’entreprise).
 4. Effectuer les rapprochements déterministes, générer un nouveau classeur de contrôle avec formules et traces.
@@ -37,9 +37,11 @@ Les trois appels de recette web ont duré de 24,7 à 29,2 secondes. Le journal M
 
 ## 4. Ce qui a changé pendant la matinée
 
-La progression a produit un diagnostic, un référentiel versionné, un contrat technique, un harnais de recette, une plateforme de formation, un conducteur et des ressources de reprise. V0.1 a formalisé 29 règles candidates ; V0.2 en comptait 37 avec le harnais testé ; V0.3 a précisé la génération du classeur, la détection contextuelle et l’accès documentaire. Le travail de la matinée s’appuie sur des briques préexistantes, notamment celles de 3A. Le temps de conception complet et les gains pour le métier n’ont pas été chronométrés.
+La progression a produit un diagnostic, un référentiel versionné, un contrat technique, un harnais de recette, une plateforme de formation, un conducteur et des ressources de reprise. V0.1 a formalisé 29 règles candidates ; V0.2 en comptait 37 avec le harnais testé ; V0.3 a précisé la génération du classeur, la détection contextuelle et l’accès documentaire. V0.3.1 explicite le traitement de schémas d’export nouveaux, les mappings validés et la détection de dérive, avec abstention si la qualification est insuffisante. Le travail de la matinée s’appuie sur des briques préexistantes, notamment celles de 3A. Le temps de conception complet et les gains pour le métier n’ont pas été chronométrés.
 
-La prochaine recette métier devra tester la génération du classeur à partir des deux exports, la parité XLS/XLSX, les situations de population différentes, une vigilance malgré un écart nul et les refus d’accès. Comparer les résultats au contrôle humain sur un dossier autorisé : couverture, erreurs, faux positifs, temps total et effort de reprise.
+La prochaine recette métier devra éprouver des exports nouveaux, y compris d’autres dispositions de colonnes, schémas et formats, des populations inédites, la génération du classeur sans modèle de contrôle fourni, la parité XLS/XLSX, les mappings ambigus ou non validés, une vigilance malgré un écart nul et les refus d’accès. Comparer les résultats au contrôle humain sur un dossier autorisé : couverture, erreurs, faux positifs, temps total et effort de reprise.
+
+[Synthèse anonymisée révisée, deux pages](assets/Cadrage_public_agent_controle_paie_2026-12-03.pdf).
 
 ## 5. Filiation pédagogique et Nexus
 

@@ -1,5 +1,9 @@
 # Manifeste de publication
 
+## Révision 4 IA — 3 décembre 2026
+
+Clarification de la portée de l’architecture agentique : le corpus initial sert à la conception d’une capacité adaptable à de nouveaux exports. CV IA public V4, cas détaillé et synthèse anonymisée V0.3.1 (deux pages) raccordés ; le PDF de cadrage garde son URL stable, l’édition précédente demeure dans Git. Les sept autres profils restent en V3. Les preuves techniques historiques sont conservées et les nouvelles recettes multi-schémas restent à effectuer. [QA de la rectification](PUBLICATION_QA_20261203_V4.md).
+
 ## Révision 3 — 3 décembre 2026
 
 Révision éditoriale des huit CV publics : apport au destinataire, hiérarchie des missions et preuves, lisibilité, maintien des liens. Nexus OS est présenté comme R&D et méthode, avec les preuves déjà qualifiées. Aucune nouvelle recette métier, aucun impact mesuré ni nouvelle version du moteur. Éditions antérieures conservées ; alias général et cartes du portfolio raccordés. [Contrôles](PUBLICATION_QA_20261203_V3.md).

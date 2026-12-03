@@ -1,6 +1,6 @@
 # Nexus OS
 
-**Un assistant documentaire éprouvé dans le cockpit interne de La KLE, et une architecture pour relier sources, travail humain et IA.** Présentation actualisée le **27 novembre 2026**.
+**Un assistant documentaire éprouvé dans le cockpit interne de La KLE, et une architecture pour relier sources, travail humain et IA.** Présentation documentaire actualisée le **3 décembre 2026**.
 
 ## Le parcours démontré
 
@@ -13,6 +13,15 @@ Ce premier usage documentaire prolonge la conversation générale déjà observ�
 Le 22 novembre, une nouvelle réponse documentaire et ses citations ont été examinées. La relecture a identifié deux extraits pertinents, une référence à corriger et une temporalité à préciser. [Détail de cette épreuve](PROOF_OF_USE.md#relecture-dune-réponse-documentaire-du-cockpit--22-novembre-2026).
 
 Deux autres situations prolongent la démarche : restitution en atelier des Enquêtes du Vivant, avec Qwen local selon le facilitateur, et conception d’un [parcours Copilot et agentique pour des professionnels de l’assurance](https://atelier-copilot-3a.vercel.app/) avec relais Codex CLI sur données fictives. Ces terrains ont chacun leurs critères et leur environnement d’exécution.
+
+## De l’usage situé aux livrables — 3 décembre 2026
+
+L’ingénierie Nexus se prolonge dans des projets professionnels : découverte du besoin, qualification des sources et des droits, conception de workflows et de parcours pédagogiques, production de livrables, contrôle, suivi des productions et réemploi. Cette continuité de méthode n’implique pas que chaque projet utilise le moteur Nexus OS.
+
+- **3A Assurances / VIAgence :** parcours Copilot, exercices et corrigés, démonstration agentique sur corpus fictif (270 mails, 55 PDF distincts), recette de suivi de dossier avec Codex CLI et contrôle humain. [Plateforme publique](https://atelier-copilot-3a.vercel.app/). Les effets sur les apprentissages et la productivité restent à évaluer.
+- **Autres cadrages professionnels :** conception de workflows de contrôle documentaire avec règles déterministes et validation humaine ; conception de plateformes de pratique après la formation, avec réemploi des parcours. Ces travaux sont des cadrages et expérimentations, non des déploiements certifiés. Les noms, documents et conditions commerciales des projets non publics restent confidentiels.
+
+Le portefeuille public de PDF reste daté du 27 novembre 2026. La présente actualisation concerne le récit des usages, les méthodes et les limites de preuve, pas une nouvelle version du moteur ni la publication de CV nominatifs récents.
 
 ## Comprendre le fonctionnement
 

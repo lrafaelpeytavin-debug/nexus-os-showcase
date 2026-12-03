@@ -21,7 +21,7 @@ L’ingénierie Nexus se prolonge dans des projets professionnels : découverte 
 - **3A Assurances / VIAgence :** parcours Copilot, exercices et corrigés, démonstration agentique sur corpus fictif (270 mails, 55 PDF distincts), recette de suivi de dossier avec Codex CLI et contrôle humain. [Plateforme publique](https://atelier-copilot-3a.vercel.app/). Les effets sur les apprentissages et la productivité restent à évaluer.
 - **Autres cadrages professionnels :** conception de workflows de contrôle documentaire avec règles déterministes et validation humaine ; conception de plateformes de pratique après la formation, avec réemploi des parcours. Ces travaux sont des cadrages et expérimentations, non des déploiements certifiés. Les noms, documents et conditions commerciales des projets non publics restent confidentiels.
 
-Le portefeuille public de PDF reste daté du 27 novembre 2026. La présente actualisation concerne le récit des usages, les méthodes et les limites de preuve, pas une nouvelle version du moteur ni la publication de CV nominatifs récents.
+Quatre profils publics actualisés le 3 décembre complètent les quatre profils sectoriels conservés du 27 novembre. Les nouvelles références confidentielles sont présentées par le type de mission.
 
 ## Comprendre le fonctionnement
 
@@ -52,12 +52,12 @@ Lucas Rafael Benavenuto est fondateur de La KLE et cofondateur de Souveraineté 
 
 Le règlement et le Contrat blanc pédagogique constituent le cadre de SA. [La KLE](https://lakle.fr), [Souveraineté en Action](https://sa.lakle.fr) et [Enquêtes du Vivant](https://enquetesduvivant.lakle.fr) conservent chacun leur fonction.
 
-Intervenant en enseignement supérieur (MBway, IPAC), formation professionnelle en assurance (VIAgence / 3A Assurances) et management en CFA (École Française Supérieure via Bahy). Le portefeuille propose sept profils complémentaires.
+Intervenant en enseignement supérieur (MBway, IPAC), formation professionnelle en assurance (VIAgence / 3A Assurances) et management en CFA (École Française Supérieure via Bahy). Le portefeuille propose huit profils complémentaires, dont le développement stratégique et les partenariats.
 
-→ [CV et entrées de parcours](CV_PORTFOLIO.md) · [CV général PDF](assets/Lucas_Benavenuto_CV_General_2026-11-27.pdf)
+→ [CV et entrées de parcours](CV_PORTFOLIO.md) · [CV général PDF](assets/Lucas_Benavenuto_CV_General_2026-12-03.pdf)
 
 ## Cette publication
 
-Le showcase public expose des usages, une architecture et des limites. Il ne distribue ni moteur privé, ni corpus, ni capture de session, ni contrats permettant de reconstruire les mécanismes d’autorité. L’actualisation du 27 novembre présente les nouveaux terrains et les sept CV ; les sources techniques et les états antérieurs restent conservés.
+Le showcase public expose des usages, une architecture et des limites. Il ne distribue ni moteur privé, ni corpus, ni capture de session, ni contrats permettant de reconstruire les mécanismes d’autorité. L’actualisation du 3 décembre enrichit les cas situés et quatre profils ; les sources techniques et les états antérieurs restent conservés. [Contrôles du 3 décembre](PUBLICATION_QA_20261203.md).
 
 [Manifeste et filiation](SHOWCASE_MANIFEST.md) · [Contrôle du portefeuille du 27 novembre](PUBLICATION_QA_20261127.md) · [Contrôle historique du 5 novembre](PUBLICATION_QA_20261105.md) · [Notice](NOTICE.md) · [Copyright](COPYRIGHT.md)

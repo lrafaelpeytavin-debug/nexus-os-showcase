@@ -1,5 +1,9 @@
 # Manifeste de publication
 
+## Actualisation du 3 décembre 2026
+
+Quatre profils (général, IA, formation et développement stratégique) actualisés ; quatre profils sectoriels du 27 novembre conservés. Les PDF publics distincts des versions de candidature exposent les réalisations situées avec anonymisation des nouvelles références. README, page web, registre de preuves et portefeuille sont raccordés. Le lien stable du CV général sert la nouvelle édition ; les fichiers datés antérieurs restent accessibles. Aucune modification du moteur ou des sources privées. [Contrôles](PUBLICATION_QA_20261203.md) · [Portefeuille](CV_PORTFOLIO.md).
+
 ## Actualisation du parcours et des preuves — 27 novembre 2026
 
 Sept CV issus des sources Word existantes, dont un profil formation et ingénierie pédagogique, sont actualisés. Les PDF gardent portrait, charte graphique, deux pages et les destinations des hyperliens des sources. Le portefeuille, README et HTML présentent les expériences professionnelles récentes. Le registre distingue les recettes sur corpus fictif, le cas documentaire et la restitution d’atelier rapportée. Les sources privées, données de participants, échanges commerciaux et code d’exécution restent hors du showcase. Aucune nouvelle version de runtime ni validation causale n’est déduite. [Contrôles](PUBLICATION_QA_20261127.md) · [Portefeuille](CV_PORTFOLIO.md)

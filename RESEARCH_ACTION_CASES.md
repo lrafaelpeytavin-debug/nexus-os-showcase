@@ -77,6 +77,10 @@ Une séance des Enquêtes du Vivant a mis en discussion les conditions de la par
 
 Le [parcours Copilot 3A](https://atelier-copilot-3a.vercel.app/) permet de travailler sur le suivi de dossiers, la vérification de pièces et la préparation de réponses. La spécialisation associe une démonstration agentique avec Codex CLI à un exercice de construction de méthode et de contrôle humain. Le travail de conception s’appuie sur les outils réellement accessibles aux participants. Le corpus est fictif. La prochaine évaluation distingue la recette technique, la capacité du formateur à conduire la tâche et la reprise par les participants.
 
+## Cas G — Transposer les méthodes à des besoins métiers (3 décembre 2026)
+
+Le travail de diagnostic et de conception relie des besoins professionnels à des sorties attendues, des règles vérifiables, des essais et des conditions de reprise. Deux cadrages complémentaires portent sur le contrôle documentaire assisté par IA et la pratique après une formation. Les prototypes et propositions conservent leur statut : leur déploiement et leur effet en situation réelle doivent encore être évalués. La contribution de Nexus porte sur les méthodes de travail et la continuité documentaire ; l'exécution des outils se qualifie dans chaque environnement. Les références confidentielles sont anonymisées.
+
 ## Comment lire les preuves
 
 | Niveau | Ce qu’il permet d’affirmer | Ce qui reste à établir |
